@@ -5,7 +5,7 @@ B --> C[Inform applicant] --> D{supplementary information requested}
 D -- yes --> E[Recieve supplementary information]
 E --> F[Execute payment]
 D -- no --> F
-F --> {Further payment Schedule?}
+F --> G{Further payment Schedule?}
 G -- yes --> F
-G -- no -- H[close applicatio]
+G -- no -- H[close application]
 ```
