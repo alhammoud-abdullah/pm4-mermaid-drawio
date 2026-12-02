@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Seite-1" id="QuSsRa4uPhYuivK15i46">
+    <mxGraphModel dx="945" dy="531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-4" edge="1" parent="1" source="aInN8R_xWmwBSbFl8zhy-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="aInN8R_xWmwBSbFl8zhy-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;align=center;" value="Application approved" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-8" edge="1" parent="1" source="aInN8R_xWmwBSbFl8zhy-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="aInN8R_xWmwBSbFl8zhy-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Decide payment schedule and required information" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-10" edge="1" parent="1" source="aInN8R_xWmwBSbFl8zhy-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="aInN8R_xWmwBSbFl8zhy-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Inform applicant" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-2" edge="1" parent="1" source="aInN8R_xWmwBSbFl8zhy-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CrxYAyRe-K7T6KMK88pk-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-3" connectable="0" parent="CrxYAyRe-K7T6KMK88pk-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="yes&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.021" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-7" edge="1" parent="1" source="aInN8R_xWmwBSbFl8zhy-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CrxYAyRe-K7T6KMK88pk-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-8" connectable="0" parent="CrxYAyRe-K7T6KMK88pk-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="no" vertex="1">
+          <mxGeometry relative="1" x="-0.0581" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aInN8R_xWmwBSbFl8zhy-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Supplementary information requested?" vertex="1">
+          <mxGeometry height="125" width="120" x="630" y="237.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-5" edge="1" parent="1" source="CrxYAyRe-K7T6KMK88pk-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CrxYAyRe-K7T6KMK88pk-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Receive supplementary information" vertex="1">
+          <mxGeometry height="60" width="120" x="900" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Execute payment" vertex="1">
+          <mxGeometry height="60" width="120" x="1140" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-12" edge="1" parent="1" source="CrxYAyRe-K7T6KMK88pk-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="390" />
+            </Array>
+            <mxPoint x="1240" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-13" connectable="0" parent="CrxYAyRe-K7T6KMK88pk-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1248" y="4" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-18" edge="1" parent="1" source="CrxYAyRe-K7T6KMK88pk-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CrxYAyRe-K7T6KMK88pk-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-19" connectable="0" parent="CrxYAyRe-K7T6KMK88pk-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="no" vertex="1">
+          <mxGeometry relative="1" x="-0.1469" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Further payment&lt;div&gt;scheduled?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="120" x="1380" y="237.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-16" edge="1" parent="1" source="CrxYAyRe-K7T6KMK88pk-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.375;entryY=0.113;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CrxYAyRe-K7T6KMK88pk-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrxYAyRe-K7T6KMK88pk-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Close application" vertex="1">
+          <mxGeometry height="60" width="120" x="1580" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
