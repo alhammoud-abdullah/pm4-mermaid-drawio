@@ -7,5 +7,5 @@ E --> F[Execute payment]
 D -- no --> F
 F --> G{Further payment Schedule?}
 G -- yes --> F
-G -- no -- H[close application]
+G -- no --> H[close application]
 ```
